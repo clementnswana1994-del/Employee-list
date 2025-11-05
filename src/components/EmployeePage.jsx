@@ -1,7 +1,7 @@
 import Header from './Header.jsx';
 import Profile from './Profile.jsx';
 import Contact from './Contact';
-import { contacts } from "./Employee-list-lab/src/data.js";
+import { contacts } from "./data.js";
 
 export default function EmployeePage({name, src, position}) {
 
